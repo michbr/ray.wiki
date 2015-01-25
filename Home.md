@@ -1,1 +1,3 @@
 Welcome to the Draco wiki!
+### I find your lack of faith disturbing
+Unluckily this wiki is completely undeveloped as of now.  Development is currently focused on design, build structure, and code.  Building a fully dynamic performance oriented C++ plugin based editor with full support for Windows, OSX, and Linux is not small task.  Documentation will come once significant implementation progress has been made and the project has enough mass behind it.
